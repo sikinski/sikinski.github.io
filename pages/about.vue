@@ -7,8 +7,8 @@
 
 <script setup>
 useSiteSeo({
-  title: 'Обо мне — Ульяна, FullStack-разработчица и AI-инженер | sikinski.dev',
-  description: 'FullStack-разработчица и AI-инженер: путь в программировании, опыт и подход к работе.',
+  title: 'Обо мне — Ульяна, FullStack-разработчица | sikinski.dev',
+  description: 'FullStack-разработчица: путь в программировании, опыт и подход к работе.',
   path: '/about',
   type: 'profile'
 })

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Фомина Ульяна — резюме</title>
+<!-- Резюме на русском. Правишь этот файл → печать в PDF → cv/Fomina_Ulyana_CV.pdf -->
+<style>
+  @page { size: A4; margin: 9mm 13mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 9pt; line-height: 1.32; color: #1d1d1f; margin: 0; }
+  h1 { font-size: 21pt; margin: 0; letter-spacing: -0.3px; }
+  .role { font-size: 11.5pt; color: #c2410c; font-weight: 600; margin: 2px 0 6px; }
+  .contacts { font-size: 9pt; color: #444; }
+  .contacts a { color: #444; text-decoration: none; }
+  .contacts span + span::before { content: "·"; margin: 0 6px; color: #aaa; }
+  h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: 1px; color: #c2410c; border-bottom: 1px solid #e5e5e5; padding-bottom: 3px; margin: 8px 0 4px; }
+  p { margin: 0 0 6px; }
+  .job { margin-bottom: 6px; break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; gap: 12px; }
+  .job-title { font-weight: 700; }
+  .job-company { color: #444; }
+  .job-dates { color: #666; white-space: nowrap; font-size: 9pt; }
+  ul { margin: 3px 0 0; padding-left: 16px; }
+  li { margin-bottom: 1px; }
+  .stack { font-size: 8.8pt; color: #555; margin-top: 3px; }
+  .skills div { display: grid; grid-template-columns: 82px 1fr; gap: 8px; margin-bottom: 2px; }
+</style>
+</head>
+<body>
+
+<h1>Фомина Ульяна</h1>
+<div class="role">FullStack-разработчик — Vue 3, Nuxt 4, Node.js</div>
+<div class="contacts">
+  <span>23 года</span>
+  <span>Челябинск (UTC+5) — только удалённо</span>
+  <span><a href="mailto:ulyana.sikinski@gmail.com">ulyana.sikinski@gmail.com</a></span>
+  <span>+7 922 708-67-19</span>
+</div>
+<div class="contacts">
+  <span><a href="https://t.me/sikinski">Telegram: @sikinski</a></span>
+  <span><a href="https://sikinski.github.io">sikinski.github.io</a></span>
+  <span><a href="https://github.com/sikinski">github.com/sikinski</a></span>
+  <span><a href="https://www.linkedin.com/in/sikinski/">linkedin.com/in/sikinski</a></span>
+</div>
+
+<h2>Обо мне</h2>
+<p>FullStack-разработчик с 4+ годами коммерческого опыта: SPA/SSR-приложения, интернет-магазины,
+админ-панели, корпоративные системы и Telegram Mini Apps на Vue 3 / Nuxt и Node.js. Руководила командой
+frontend-разработчиков до 5 человек. Веду проекты полного цикла — от архитектуры и общения с заказчиком
+до деплоя. Каждый день работаю с AI-инструментами (Claude Code, Cursor) и делаю AI-ассистентов на Node.js:
+отбор данных через LLM, структурированные ответы, автоматизация браузера на Playwright, доставка результатов в Telegram.</p>
+
+<h2>Опыт работы</h2>
+
+<div class="job">
+  <div class="job-head">
+    <div><span class="job-title">Frontend-разработчик</span> — <span class="job-company">ООО «ЭлСервис» (e-commerce)</span></div>
+    <div class="job-dates">янв 2026 — май 2026</div>
+  </div>
+  <ul>
+    <li>Собрала веб-приложение интернет-магазина с нуля на Vue / Nuxt 4: каталог, корзина, оформление заказа; архитектура компонентов, Pinia, REST API.</li>
+    <li>Поддерживала и развивала существующий код магазина: новый функционал, исправление багов, рефакторинг legacy.</li>
+    <li>Разрабатывала Telegram Mini App: адаптация интерфейса под мобильную платформу, интеграция с backend.</li>
+    <li>Подключила оплату (ЮKassa, СДЭК Pay — webhook, статусы оплаты), карты и доставку (Яндекс.Карты, пункты выдачи и расчёт доставки СДЭК).</li>
+    <li>Темы оформления магазина и адаптивная вёрстка; Docker, Nginx, деплой и сопровождение окружений.</li>
+  </ul>
+  <div class="stack">Nuxt 4 · Vue 3 · Pinia · REST API · Telegram Mini Apps · Docker · Nginx</div>
+</div>
+
+<div class="job">
+  <div class="job-head">
+    <div><span class="job-title">Frontend-разработчик, тимлид</span> — <span class="job-company">VSL (веб-студия)</span></div>
+    <div class="job-dates">окт 2022 — дек 2025</div>
+  </div>
+  <ul>
+    <li>Руководила командой frontend-разработчиков до 5 человек: архитектура, code review, наставничество, распределение задач.</li>
+    <li>Вела коммерческие SPA/SSR-проекты полного цикла: общение с заказчиками, бизнес-логика, сборка и деплой.</li>
+    <li>SEO и производительность: Lighthouse / PageSpeed, Core Web Vitals, code splitting, оптимизация бандла и изображений.</li>
+    <li>Авторизация (JWT, OAuth), middleware, административные панели.</li>
+    <li>Интеграции: платёжные системы, Яндекс.Карты, OpenStreetMap, Яндекс.Метрика, Google Analytics, EmailJS, внешние API.</li>
+    <li>Адаптивная семантичная вёрстка по макетам Figma, при необходимости — собственный дизайн.</li>
+  </ul>
+  <div class="stack">Vue 3 · Nuxt · Vite · JWT · OAuth · Figma · Docker · Nginx</div>
+</div>
+
+<div class="job">
+  <div class="job-head">
+    <div><span class="job-title">Frontend-разработчик</span> — <span class="job-company">КОНАР (промышленное производство)</span></div>
+    <div class="job-dates">окт 2023 — апр 2025</div>
+  </div>
+  <ul>
+    <li>Интерфейсы корпоративных SPA/SSR-приложений и административных систем в Agile-команде (спринты, стендапы, MVP).</li>
+    <li>Интеграция с backend через REST API и WebSocket, сторонние сервисы.</li>
+    <li>Модули авторизации и управления доступом, внутренние микросервисы; оптимизация бандла, Docker и Nginx.</li>
+  </ul>
+  <div class="stack">Vue 3 · SPA / SSR · REST API · WebSocket · Docker · Nginx</div>
+</div>
+
+<div class="job">
+  <div class="job-head">
+    <div><span class="job-title">Верстальщик</span> — <span class="job-company">фриланс</span></div>
+    <div class="job-dates">июл 2020 — ноя 2020</div>
+  </div>
+  <ul>
+    <li>Лендинги и страницы по макетам Figma, pixel-perfect, адаптивно и кроссбраузерно; работа с заказчиками через Kwork и Telegram.</li>
+  </ul>
+</div>
+
+<h2>AI-проекты (свои, работают каждый день)</h2>
+<ul>
+  <li><b>Ассистенты для поиска работы</b> (hh.ru, GeekJob, Telegram-каналы, Hostaway) — находят вакансии, оценивают их через LLM, пишут сопроводительные письма и откликаются сами или по одной кнопке в Telegram-боте. Node.js, Fastify, Playwright, PostgreSQL, Prisma, Docker.</li>
+  <li><b>AI-ассистент для Kwork</b> — каждые 5 минут проверяет новые заказы, через LLM отбирает подходящие и присылает их в Telegram с ценой, сроком и черновиком отклика.</li>
+  <li><b>Мониторинг ассистентов</b> — перезапускает упавшие и зависшие процессы, разбирает логи, сообщает о проблемах и присылает вечерний отчёт в Telegram.</li>
+  <li>Промпты с ответом в JSON, валидация ответов, повторы, переключение провайдеров при лимитах; Groq, OpenRouter, Claude.</li>
+</ul>
+
+<h2>Навыки</h2>
+<div class="skills">
+  <div><b>Frontend</b> Vue 3, Nuxt 3/4, Composition API, Pinia, Vue Router, JavaScript (ES6+), TypeScript, Vite, HTML, CSS/Sass, SSR/SSG, i18n</div>
+  <div><b>Backend</b> Node.js, Fastify, PostgreSQL, MySQL, Prisma, REST API, WebSocket</div>
+  <div><b>AI</b> LLM API, prompt engineering, структурированные ответы, AI-агенты и автоматизации, Claude Code, Cursor</div>
+  <div><b>DevOps</b> Git, Docker, Docker Compose, Nginx, CI/CD, Linux, Playwright, Figma</div>
+  <div><b>Языки</b> русский — родной; английский — разговорный</div>
+</div>
+
+</body>
+</html>

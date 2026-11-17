@@ -15,7 +15,7 @@ import { serviceGroups } from '#shared/services'
 const { siteUrl } = useRuntimeConfig().public
 
 const description = 'Разработка под ключ: интернет-магазины с оплатой и доставкой, PWA-приложения, Telegram-боты и AI-ассистенты. '
-  + 'FullStack-разработчица и AI-инженер с опытом 5+ лет.'
+  + 'FullStack-разработчица с опытом 5+ лет.'
 
 useSiteSeo({
   title: 'Разработка сайтов, Telegram-ботов и AI-ассистентов под ключ — sikinski.dev',
@@ -36,7 +36,7 @@ useHead({
           '@id': `${siteUrl}/#person`,
           name: 'Ульяна',
           alternateName: 'sikinski',
-          jobTitle: 'FullStack-разработчица, AI-инженер',
+          jobTitle: 'FullStack-разработчица',
           url: siteUrl,
           image: `${siteUrl}/images/portrait-2.jpg`,
           email: 'mailto:ulyana.sikinski@gmail.com',

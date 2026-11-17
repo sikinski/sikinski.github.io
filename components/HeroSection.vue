@@ -4,7 +4,7 @@
 
     <div class="inner container page-padding">
       <div class="top">
-        <span class="label">FullStack · AI-инженер</span>
+        <span class="label">FullStack-разработчица</span>
         <span class="year">Портфолио / 2026</span>
       </div>
 
@@ -17,7 +17,7 @@
 
       <div class="content">
         <p class="subtitle">
-          AI-инженер <span class="subtitle-accent">/</span> <span class="nowrap">5+ лет</span> в программировании
+          FullStack <span class="subtitle-accent">/</span> <span class="nowrap">5+ лет</span> в программировании
         </p>
         <p class="lead">
           Под ключ: интернет-магазины с онлайн-оплатой и доставкой, мобильные PWA-приложения,
