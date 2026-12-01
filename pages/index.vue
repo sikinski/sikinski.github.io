@@ -38,7 +38,7 @@ useHead({
           alternateName: 'sikinski',
           jobTitle: 'FullStack-разработчица',
           url: siteUrl,
-          image: `${siteUrl}/images/portrait-2.jpg`,
+          image: `${siteUrl}/images/portrait.jpg`,
           email: 'mailto:ulyana.sikinski@gmail.com',
           knowsAbout: ['AI-ассистенты', 'LLM', 'Telegram-боты', 'PWA', 'Node.js', 'Vue 3', 'Nuxt 4', 'PostgreSQL', 'Docker'],
           sameAs: [

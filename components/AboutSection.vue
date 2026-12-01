@@ -10,8 +10,8 @@
         <figure class="portrait">
           <div class="frame">
             <picture>
-              <source srcset="/images/portrait-2.webp" type="image/webp">
-              <img src="/images/portrait-2.jpg" alt="Ульяна — FullStack-разработчица" width="960" height="1280" loading="lazy">
+              <source srcset="/images/portrait.webp" type="image/webp">
+              <img src="/images/portrait.jpg" alt="Ульяна — FullStack-разработчица" width="2028" height="2560" loading="lazy">
             </picture>
           </div>
         </figure>
