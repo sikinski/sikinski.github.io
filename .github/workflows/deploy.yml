@@ -35,11 +35,12 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      # Сайт живёт на своём домене sikinski.dev, поэтому baseURL — корень
+      # Сайт на GitHub Pages (sikinski.github.io). siteUrl нужен для og:image в превью ссылок
       - name: Generate
         run: pnpm generate
         env:
           NUXT_PUBLIC_YANDEX_METRIKA_ID: '114135373'
+          NUXT_PUBLIC_SITE_URL: 'https://sikinski.github.io'
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

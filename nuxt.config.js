@@ -34,7 +34,8 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       // Адрес сайта для canonical, Open Graph и sitemap. Переопределяется через NUXT_PUBLIC_SITE_URL
-      siteUrl: 'https://sikinski.dev'
+      // Сейчас сайт на GitHub Pages: https://sikinski.github.io (своего домена sikinski.dev пока нет)
+      siteUrl: 'https://sikinski.github.io'
     }
   },
 

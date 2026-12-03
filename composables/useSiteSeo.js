@@ -12,11 +12,17 @@ export function useSiteSeo({ title, description, path = '/', type = 'website' })
     ogType: type,
     ogUrl: url,
     ogImage: image,
+    ogImageSecureUrl: image,
+    ogImageType: 'image/png',
     ogImageWidth: 1200,
     ogImageHeight: 630,
+    ogImageAlt: title,
     ogSiteName: 'sikinski.dev',
     ogLocale: 'ru_RU',
-    twitterCard: 'summary_large_image'
+    twitterCard: 'summary_large_image',
+    twitterTitle: title,
+    twitterDescription: description,
+    twitterImage: image
   })
 
   useHead({
